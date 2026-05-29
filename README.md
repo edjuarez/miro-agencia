@@ -1,18 +1,31 @@
-# React + Vite
+# MIRO — Agencia Creativa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page institucional de alto impacto visual desarrollada bajo una estética brutalista y minimalista. El diseño juega con contrastes fuertes de color, layouts asimétricos y tipografía masiva para transmitir una identidad sólida y cinematográfica.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologías
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **React** (Componentes modulares y estado local para interacciones)
+* **TypeScript** (Tipado estático y robustez en el desarrollo)
+* **Tailwind CSS** (Estilado rápido, utility-first y diseño responsivo)
+* **Vite** (Build tool ultra rápido para el entorno de desarrollo)
 
-## React Compiler
+---
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## 📂 Estructura de Secciones
 
-Note: This will impact Vite dev & build performances.
+El layout está construido de forma secuencial dividiendo la narrativa de la agencia en componentes atómicos e independientes dentro de `src/components/sections/`:
 
-## Expanding the ESLint configuration
+* **`Hero`**: Apertura de impacto con el branding principal.
+* **`QueHacemos`**: Bloque claro que detalla las verticales de negocio con alineación a la derecha.
+* **`QuienesSomos`**: Bloque oscuro de introducción a la filosofía de la agencia con alineación a la izquierda.
+* **`Filosofia`**: Sección oscura de 3 columnas que expone los pilares fundamentales (Propósito, Creatividad, Resultados).
+* **`Servicios`**: Acordeón interactivo modular sobre fondo claro para desplegar detalles específicos.
+* **`Contacto`**: Cierre de alta conversión con fondo naranja corporativo (`bg-miro-orange`).
+* **`Footer`**: Pie de página institucional con links de navegación y redes sociales en formato abreviado.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📐 Detalles de Diseño
+
+* **Tipografía:** Combinación de fuentes tipográficas para emular la estética de marcas contemporáneas de diseño y estudios visuales.
+* **Paleta de Colores:** Alternancia estricta entre fondos claros (`bg-miro-light`), oscuros (`bg-miro-dark`) y el color de acento característico (`bg-miro-orange`).
